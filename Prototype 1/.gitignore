@@ -1,0 +1,46 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Sysroot/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Rider
+.idea/
+
+# Auto-generated crash and log files
+*.stackdump
+*.pidb
+*.booproj
+
+# Crash Reports
+*.crash
+
+# Unity cloud build
+/[Bb]uilds/
+
+# Packages cache
+Packages/com.unity.analytics/
+Packages/com.unity.collab-proxy/
+Packages/com.unity.package-manager/
+Packages/com.unity.ads/
+Packages/com.unity.purchasing/
+Packages/com.unity.textmeshpro/
